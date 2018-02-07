@@ -1,4 +1,5 @@
 # Item Groups
+
 ## What are Item Groups?
 An item group is a group of similar items, used by survivors. All items from an item group share the same add-ons and usually serve the same purpose.
 
